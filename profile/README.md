@@ -41,7 +41,7 @@ Did search miss a file you know is there? Did your taskbar move to the wrong mon
   <td align="center" valign="top" width="25%"><a href="https://github.com/Lemxy"><img src="https://github.com/Lemxy.png?size=200" width="96" alt="Lemxy"><br><b>Lemxy</b></a><br>Owner<br>Developer &amp; Maintainer</td>
   <td align="center" valign="top" width="25%"><a href="https://github.com/Gh0st2222"><img src="https://github.com/Gh0st2222.png?size=200" width="96" alt="Gh0st2222"><br><b>Gh0st2222</b></a><br>Developer<br>Occasional Maintainer</td>
   <td align="center" valign="top" width="25%"><a href="https://github.com/ValkyrieOS"><img src="https://github.com/ValkyrieOS.png?size=200" width="96" alt="ValkyrieOS"><br><b>ValkyrieOS</b></a><br>Maintainer</td>
-  <td align="center" valign="top" width="25%"><a href="https://github.com/theguy000"><img src="https://github.com/theguy000.png?size=200" width="96" alt="theguy000"><br><b>theguy000</b></a><br>Developer</td>
+  <td align="center" valign="top" width="25%"><a href="https://github.com/theguy000"><img src="https://github.com/theguy000.png?size=200" width="96" alt="theguy000"><br><b>theguy000</b></a><br>Developer<br>Occasional Maintainer</td>
 </tr>
 </table>
 
